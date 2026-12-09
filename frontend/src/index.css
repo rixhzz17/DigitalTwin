@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@theme {
+  --color-signal-orange: #FF6D29;
+  --color-signal-orangeHover: #FF8447;
+  --color-surface-nearBlack: #161316;
+  --color-surface-deepBrown: #453027;
+  --color-surface-panel: #1E1A1E;
+  --color-surface-panelBorder: #2E272D;
+  --color-surface-hover: #292328;
+  --color-surface-card: #1B171B;
+  --color-text-primary: #FFFFFF;
+  --color-text-muted: #BABABA;
+  --color-text-subtle: #8C8289;
+  --color-status-normal: #22C55E;
+  --color-status-warning: #F59E0B;
+  --color-status-critical: #EF4444;
+  --color-status-info: #06B6D4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #161316;
+  color: #FFFFFF;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom industrial scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #161316;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E272D;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF6D29;
+}
+
+/* Glass & panel utility classes */
+.industrial-panel {
+  background: #1B171B;
+  border: 1px solid #2E272D;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.industrial-panel-hover {
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.industrial-panel-hover:hover {
+  border-color: rgba(255, 109, 41, 0.45);
+  box-shadow: 0 8px 30px rgba(255, 109, 41, 0.08);
+}
+
+.shadow-glow-orange {
+  box-shadow: 0 0 25px -5px rgba(255, 109, 41, 0.35);
+}
+
+.shadow-panel {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+}
+
+.badge-normal {
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  color: #4ADE80;
+}
+
+.badge-warning {
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  color: #FBBF24;
+}
+
+.badge-critical {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #F87171;
+}
+
+.badge-info {
+  background: rgba(6, 182, 212, 0.12);
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  color: #38BDF8;
+}
